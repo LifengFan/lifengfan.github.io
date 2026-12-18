@@ -215,7 +215,8 @@
   year: 2026
   conference: CVPR Findings, 2026.
   tags:
-    - tag: Paper (coming)
+    - tag: Paper
+      link: https://openaccess.thecvf.com/content/CVPR2026F/papers/Li_PureSpace_A_Benchmark_for_Abstract_Spatial_Reasoning_in_Vision-Language_Models_CVPRF_2026_paper.pdf
   image: cvpr2026finding-pipeline.png
 
 
