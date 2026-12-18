@@ -96,6 +96,7 @@
 #    - tag: Arxiv
 #      link:
 #  image: video-backdoor-attack.png
+-
 - title: "MentalWM-Bench: Evaluating Mental-State Transitions in Video World Models"
   authors:
     - name: Xiaoyuan Zhang
@@ -112,7 +113,7 @@
       website: https://zhusongchun.net/
     - name: Yaodong Yang
       website: https://yangyaodong.com/
-    - name: Lifeng Fan
+    - name: <strong>Lifeng Fan<sup>&#x2709;</sup></strong>
       website: https://lifengfan.github.io/
   year: 2027
   conference: International Conference on Learning Representations (ICLR), 2027.
@@ -139,7 +140,7 @@
       website: https://www.zlz.link/
     - name: Song-Chun Zhu
       website: https://zhusongchun.net/
-    - name: Lifeng Fan
+    - name: <strong>Lifeng Fan<sup>&#x2709;</sup></strong>
       website: https://lifengfan.github.io/
   year: 2027
   conference: International Conference on Learning Representations (ICLR), 2027.
@@ -159,9 +160,9 @@
       website: https://rohanmovva.com/
     - name: Saanvi Thummalapally
       website: https://profiles.stanford.edu/saanvi-thummalapally
-    - name: Lifeng Fan
+    - name: <strong>Lifeng Fan<sup>&#x2709;</sup></strong>
       website: https://lifengfan.github.io/
-    - name: Derek F. Amanatullah
+    - name: Derek F. Amanatullah<sup>&#x2709;</sup>
       website: https://derekamanatullah.com/
   year: 2027
   conference: AAAI W3PHIAI workshop, 2027.
