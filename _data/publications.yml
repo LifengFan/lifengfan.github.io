@@ -96,6 +96,80 @@
 #    - tag: Arxiv
 #      link:
 #  image: video-backdoor-attack.png
+- title: "MentalWM-Bench: Evaluating Mental-State Transitions in Video World Models"
+  authors:
+    - name: Xiaoyuan Zhang
+      website: https://glue25.github.io/
+    - name: Xinyi He
+      website: https://openreview.net/profile?id=%7EXinyi_He4
+    - name: Zihan Liu
+      website:
+    - name: Lixing Niu
+      website: https://openreview.net/profile?id=~Lixing_Niu1
+    - name: Fanqi Kong
+      website: https://kfq20.github.io/
+    - name: Song-Chun Zhu
+      website: https://zhusongchun.net/
+    - name: Yaodong Yang
+      website: https://yangyaodong.com/
+    - name: Lifeng Fan
+      website: https://lifengfan.github.io/
+  year: 2027
+  conference: International Conference on Learning Representations (ICLR), 2027.
+  tags:
+    - tag: Paper
+      link: https://openreview.net/forum?id=FsbKgWIeeP&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)
+  image: mwm_iclr27.png
+
+
+
+- title: "Solve, Recover, Reuse: LLM Reasoning Across Workflows with Corrupted Contexts"
+  authors:
+    - name: Xinyi He
+      website: https://openreview.net/profile?id=%7EXinyi_He4
+    - name: Yuxi Ma
+      website: https://mayuxi.com/
+    - name: Zhihao Cao
+      website: https://openreview.net/profile?id=~Zhihao_Cao1
+    - name: Liangru Xiang
+      website: https://openreview.net/profile?id=~Liangru_Xiang1
+    - name: Yujia Peng
+      website: https://www.psy.pku.edu.cn/english/people/faculty/professor/yujiapeng/index.htm
+    - name: Zhenliang Zhang
+      website: https://www.zlz.link/
+    - name: Song-Chun Zhu
+      website: https://zhusongchun.net/
+    - name: Lifeng Fan
+      website: https://lifengfan.github.io/
+  year: 2027
+  conference: International Conference on Learning Representations (ICLR), 2027.
+  tags:
+    - tag: Paper
+      link: Coming soon
+  image: solver_iclr27.png
+
+
+- title: "DISCOV-OR: A Spatio-Temporal Dataset for Sterile-Field Understanding in Real Operating Rooms"
+  authors:
+    - name: Jeongyeon Kim
+      website: https://www.jeongyeon.kim/
+    - name: Dorian Gulley
+      website: https://web.stanford.edu/~dgulley/
+    - name: Rohan Movva
+      website: https://rohanmovva.com/
+    - name: Saanvi Thummalapally
+      website: https://profiles.stanford.edu/saanvi-thummalapally
+    - name: Lifeng Fan
+      website: https://lifengfan.github.io/
+    - name: Derek F. Amanatullah
+      website: https://derekamanatullah.com/
+  year: 2027
+  conference: AAAI W3PHIAI workshop, 2027.
+  tags:
+    - tag: Paper
+      link: coming
+  image: aaai27workshop.png
+
 
 - title: "IntentQA: Intent Question Answering in Videos by Cognitive Context Reasoning"
   authors:
