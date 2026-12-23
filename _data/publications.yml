@@ -77,26 +77,6 @@
 #      link:
 #  image: mindmaster_game.png
 
-
-#- title: "Trigger Modulation via Motion Awareness and Sparse Keyframe Injection for Video Backdoor Attacks"
-#  authors:
-#    - name: Min Li
-#      website:
-#    - name: Tangfei Liao
-#      website:
-#    - name: Chaojian Yu
-#      website:
-#    - name: <strong>Lifeng Fan</strong>
-#      website: https://lifengfan.github.io/
-#    - name: Xinge You
-#      website: https://scholar.google.com/citations?user=v7bRZX8AAAAJ&hl=zh-CN
-#  year: 2025
-#  conference: Under Review
-#  tags:
-#    - tag: Arxiv
-#      link:
-#  image: video-backdoor-attack.png
-
 - title: "MentalWM-Bench: Evaluating Mental-State Transitions in Video World Models"
   authors:
     - name: Xiaoyuan Zhang
@@ -170,6 +150,31 @@
     - tag: Paper (coming)
       link:
   image: aaai27workshop.png
+
+- title: "Trigger Modulation via Motion Awareness and Sparse Keyframe Injection for Video Backdoor Attacks"
+  authors:
+    - name: Min Li
+      website:
+    - name: Tangfei Liao
+      website:
+    - name: Shuo Ye
+      website:
+    - name: Ziming Hong
+      website:
+    - name: Chaojian Yu
+      website:
+    - name: <strong>Lifeng Fan<sup>&#x2709;</sup></strong>
+      website: https://lifengfan.github.io/
+    - name: Xinge You<sup>&#x2709;</sup>
+      website: https://scholar.google.com/citations?user=v7bRZX8AAAAJ&hl=zh-CN
+  year: 2026
+  conference: International Journal of Computer Vision (IJCV), 2026.
+  tags:
+    - tag: Paper
+      link: https://doi.org/10.1007/s11263-026-03102-9
+    - tag: Code
+      link: https://github.com/lm495455/MoSKA
+  image: ijcv26.png
 
 
 - title: "IntentQA: Intent Question Answering in Videos by Cognitive Context Reasoning"
