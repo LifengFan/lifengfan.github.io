@@ -7,6 +7,16 @@ image_width: is-one-third
 text_width: is-two-thirds
 ---
 
+<style>
+.hero-body {
+  padding-top: 20px !important;
+}
+
+.content > h1:empty {
+  display: none;
+}
+</style>
+
 <div class="columns">
   <div class="column">
     <p style="margin: 0; font-style: italic; color: #555; line-height: 1.6;">
@@ -22,6 +32,3 @@ text_width: is-two-thirds
 {% for item in site.data.publications %}
 {% include publication-item.html %}
 {% endfor %}
-
-
-
